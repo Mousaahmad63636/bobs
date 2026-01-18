@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "pages/api/menu.js": {
+      "maxDuration": 10
+    }
+  }
+}
